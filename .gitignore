@@ -149,7 +149,9 @@ Desktop.ini
 *~
 
 # Data files (uncomment if you don't want to track datasets)
-# Datasets/
+Datasets/
+!Datasets/sample/
+!Datasets/sample/sample_prices.csv
 
 # PowerPoint/Presentation files
 *.pptx

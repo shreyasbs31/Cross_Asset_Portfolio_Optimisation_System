@@ -97,6 +97,25 @@ jupyter notebook Cross_Asset_Portfolio_Optimization.ipynb
 
 ---
 
+## 🔽 Data Download
+
+Raw datasets are intentionally excluded from the repository. To reproduce the analysis, use the supplied `scripts/download_data.py` which downloads historical price data (via `yfinance`) into a local `Datasets/` folder.
+
+Example:
+
+```bash
+# create venv and install deps
+python -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+
+# download data into Datasets/ (this keeps large raw files out of git)
+python scripts/download_data.py
+```
+
+You can also inspect `Datasets/sample/sample_prices.csv` for a small publishable example used in the notebook.
+
+
 ## 📁 Project Structure
 
 ```
