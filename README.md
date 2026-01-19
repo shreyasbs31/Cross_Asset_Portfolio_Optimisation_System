@@ -1,4 +1,4 @@
-# 📈 Cross-Asset Portfolio Optimization System
+# Cross-Asset Portfolio Optimization System
 
 [![Python](https://img.shields.io/badge/Python-3.9+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
@@ -8,7 +8,7 @@ A **production-ready systematic portfolio optimization system** leveraging **Hie
 
 ---
 
-## 🎯 Key Results
+## Key Results
 
 | Metric | Portfolio | Benchmark (NASDAQ 100) | Improvement |
 |--------|-----------|------------------------|-------------|
@@ -23,7 +23,7 @@ A **production-ready systematic portfolio optimization system** leveraging **Hie
 
 ---
 
-## 🚀 Features
+## Features
 
 ### Core Components
 - **Hierarchical Risk Parity (HRP)**: Machine learning-based allocation using hierarchical clustering and inverse variance weighting
@@ -47,7 +47,7 @@ A **production-ready systematic portfolio optimization system** leveraging **Hie
 
 ---
 
-## 📊 Methodology
+## Methodology
 
 ### 1. Hierarchical Risk Parity (HRP)
 Unlike traditional mean-variance optimization, HRP:
@@ -97,7 +97,7 @@ jupyter notebook Cross_Asset_Portfolio_Optimization.ipynb
 
 ---
 
-## 🔽 Data Download
+## Data Download
 
 Raw datasets are intentionally excluded from the repository. To reproduce the analysis, use the supplied `scripts/download_data.py` which downloads historical price data (via `yfinance`) into a local `Datasets/` folder.
 
@@ -116,7 +116,7 @@ python scripts/download_data.py
 You can also inspect `Datasets/sample/sample_prices.csv` for a small publishable example used in the notebook.
 
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 Portfolio_Optimisation_System/
@@ -142,7 +142,7 @@ Portfolio_Optimisation_System/
 
 ---
 
-## 📈 Performance Visualizations
+## Performance Visualizations
 
 The notebook generates comprehensive visualizations including:
 
@@ -155,7 +155,7 @@ The notebook generates comprehensive visualizations including:
 
 ---
 
-## 🔬 Technical Implementation
+## Technical Implementation
 
 ### Key Algorithms
 
@@ -181,7 +181,7 @@ weight_i = weight_parent × (σ_i^(-1) / Σ σ_j^(-1))
 
 ---
 
-## 📚 Theoretical Foundation
+## Theoretical Foundation
 
 ### Why HRP Over Mean-Variance Optimization?
 
@@ -200,13 +200,13 @@ weight_i = weight_parent × (σ_i^(-1) / Σ σ_j^(-1))
 
 ---
 
-## ⚠️ Disclaimer
+## Disclaimer
 
 This project is for **educational and research purposes only**. It is not financial advice. Past performance does not guarantee future results. Always conduct your own research and consult with qualified financial advisors before making investment decisions.
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request. For major changes, please open an issue first to discuss what you would like to change.
 
@@ -218,20 +218,20 @@ Contributions are welcome! Please feel free to submit a Pull Request. For major 
 
 ---
 
-## 📄 License
+## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ---
 
-## 👥 Authors
+## Authors
 
 - **Shreyas B S** - *Lead Developer*
 - **Dhruv Agrawal** - *Co-Developer*
 
 ---
 
-## 🌟 Acknowledgments
+## Acknowledgments
 
 - Data sourced from Yahoo Finance, Investing.com, Bitfinex, and Binance
 - Inspired by research in quantitative portfolio management
