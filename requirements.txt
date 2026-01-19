@@ -1,0 +1,24 @@
+# Cross-Asset Portfolio Optimization System
+# Python Dependencies
+
+# Core Data Manipulation
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Scientific Computing & Statistics
+scipy>=1.10.0
+
+# Jupyter Notebook Support
+jupyter>=1.0.0
+notebook>=7.0.0
+ipykernel>=6.0.0
+
+# Optional: Enhanced Visualization
+plotly>=5.0.0
+
+# Optional: Progress Bars
+tqdm>=4.65.0
