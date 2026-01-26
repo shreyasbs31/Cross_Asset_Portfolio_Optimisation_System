@@ -226,7 +226,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## Authors
 
-- **Shreyas B S** - *Lead Developer*
+- **Shreyas B S** - *Co-Developer*
 - **Dhruv Agrawal** - *Co-Developer*
 
 ---
@@ -239,6 +239,3 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-<p align="center">
-  <b>⭐ Star this repository if you found it helpful!</b>
-</p>
