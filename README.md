@@ -237,5 +237,5 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - Inspired by research in quantitative portfolio management
 - Built with Python scientific computing ecosystem (NumPy, Pandas, SciPy, Matplotlib)
 
----
+----
 
